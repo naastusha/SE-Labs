@@ -52,7 +52,6 @@ def get_stats(users, workouts):
     print(f"Сожжено калорий: {total_calories}")
     print(f"Общее время: {total_duration / 60:.1f} часов")
     print(f"Пройдено дистанции: {total_distance:.1f} км")
-
 if __name__ == '__main__':
     users = load_users_data()
     workouts = load_workouts_data()
