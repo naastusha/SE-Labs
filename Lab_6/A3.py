@@ -69,7 +69,6 @@ def plot_user_comparison(users):
     plt.xticks(rotation=45)
     plt.tight_layout()
     plt.show()
-
 if __name__ == '__main__':
     users = load_users_data()
     workouts = load_workouts_data()
