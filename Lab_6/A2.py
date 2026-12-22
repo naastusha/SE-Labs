@@ -24,7 +24,6 @@ def analyze_workout_types(workouts):
         if workout_type not in types:
             types[workout_type] = []
         types[workout_type].append(workout)
-
     print("\nРАСПРЕДЕЛЕНИЕ ПО ТИПАМ ТРЕНИРОВОК:")
     for workout_type, items in types.items():
         count = len(items)
